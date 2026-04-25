@@ -1,12 +1,4 @@
-﻿# Medical_RAG_Chatbot
 # MEDICAL RAG CHATBOT
-
-## Clone the Project
-
-```bash
-git clone https://github.com/data-guru0/LLMOPS-2-TESTING-MEDICAL.git
-cd LLMOPS-2-TESTING-MEDICAL
-```
 
 ## Create a Virtual Environment (Windows)
 
