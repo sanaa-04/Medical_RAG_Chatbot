@@ -1,4 +1,4 @@
-# MEDICAL RAG CHATBOT
+# MEDICAL RAG CHATBOT DOCUMENTATION
 
 ## Create a Virtual Environment (Windows)
 
@@ -321,4 +321,4 @@ If all stages succeed (Checkout → Build → Trivy Scan → Push to ECR → Dep
 
 🎉 **CI/CD Deployment to AWS App Runner is complete!**
 
-✅ Your app is now live and running on AWS 🚀
+✅ Our app is now live and running on AWS 🚀
